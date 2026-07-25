@@ -84,7 +84,7 @@ No frameworks. No build tools. No `npm install`.
 ## 🔗 Links
 
 - **GitHub Repository:** [anneisza/CodingCamp-20July26-rizafitriaistiqomahzaitunah](https://github.com/anneisza/CodingCamp-20July26-rizafitriaistiqomahzaitunah)
-- **Live Demo:** [https://your-deploy-link-here](https://your-deploy-link-here) *(replace with your actual deployment URL)*
+- **Live Demo:** ([https://anneisza.github.io/CodingCamp-20July26-rizafitriaistiqomahzaitunah/](https://anneisza.github.io/CodingCamp-20July26-rizafitriaistiqomahzaitunah/))
 
 ---
 
